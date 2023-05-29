@@ -184,7 +184,7 @@ if minetest.get_modpath("bushes_classic") or sandwiches.ingredient_support.berry
   		{"group:food_sugar", "group:food_pot", "group:food_sugar"},
   		{"group:food_grapes", "group:food_sugar", "group:food_grapes"},
   	},
-  	replacements = {{"group:food_pot", "group:food_pot"}},
+  	replacements = {{"group:food_pot", pot }},
   })
 
   minetest.register_craftitem("sandwiches:multi_jam", {
@@ -200,7 +200,7 @@ if minetest.get_modpath("bushes_classic") or sandwiches.ingredient_support.berry
   		{"group:food_sugar", "group:food_pot", "group:food_sugar"},
   		{"group:food_berry", "group:food_sugar", "group:food_berry"},
   	},
-  	replacements = {{"group:food_pot", "group:food_pot"}},
+  	replacements = {{"group:food_pot", pot}},
   })
   minetest.register_craft({
   	output = "sandwiches:multi_jam 3",
