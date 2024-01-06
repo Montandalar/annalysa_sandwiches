@@ -146,6 +146,28 @@ if minetest.get_modpath("bushes_classic") or sandwiches.ingredient_support.berry
   })
 
 -- JAM AND JELLY --
+
+  minetest.register_craftitem("sandwiches:multi_jam", {
+      description = "Multi jam",
+      on_use = minetest.item_eat(2),
+      groups = {food = 2, food_jam = 1, flammable = 1},
+      inventory_image = "sandwiches_multi_jam.png"
+  })
+  minetest.register_craft({
+  	output = "sandwiches:multi_jam 5",
+  	recipe = {
+  		{"group:food_berry", "group:food_sugar", "group:food_berry"},
+  		{"group:food_sugar", "group:food_pot", "group:food_sugar"},
+  		{"group:food_berry", "group:food_sugar", "group:food_berry"},
+  	},
+  	replacements = {{"group:food_pot", pot}},
+  })
+  minetest.register_craft({
+  	output = "sandwiches:multi_jam 3",
+  	type = "shapeless";
+  	recipe = { "group:food_jam", "group:food_jam", "group:food_jam", },
+})
+
   local jj = {
     ["blue"] =  { {food_jam = 1, food_blueberry_jam = 1, flammable = 1},},
     ["rasp"] =  { {food_jam = 1, food_raspberry_jam = 1, flammable = 1},},
@@ -184,29 +206,9 @@ if minetest.get_modpath("bushes_classic") or sandwiches.ingredient_support.berry
   		{"group:food_sugar", "group:food_pot", "group:food_sugar"},
   		{"group:food_grapes", "group:food_sugar", "group:food_grapes"},
   	},
-  	replacements = {{"group:food_pot", "group:food_pot"}},
+  	replacements = {{"group:food_pot", pot }},
   })
 
-  minetest.register_craftitem("sandwiches:multi_jam", {
-      description = "Multi jam",
-      on_use = minetest.item_eat(2),
-      groups = {food = 2, food_jam = 1, flammable = 1},
-      inventory_image = "sandwiches_multi_jam.png"
-  })
-  minetest.register_craft({
-  	output = "sandwiches:multi_jam 5",
-  	recipe = {
-  		{"group:food_berry", "group:food_sugar", "group:food_berry"},
-  		{"group:food_sugar", "group:food_pot", "group:food_sugar"},
-  		{"group:food_berry", "group:food_sugar", "group:food_berry"},
-  	},
-  	replacements = {{"group:food_pot", "group:food_pot"}},
-  })
-  minetest.register_craft({
-  	output = "sandwiches:multi_jam 3",
-  	type = "shapeless";
-  	recipe = { "group:food_jam", "group:food_jam", "group:food_jam", },
-  })
 
 end -- if merries are registered
 
