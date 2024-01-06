@@ -389,7 +389,7 @@ local sandwiches_recipes = {
   ["blueberry_jam"] =        {{"veggie", "veggie", "veggie"}, "Blueberry jam", 7,
                               {"sandwiches:blueberry_jam", "sandwiches:blueberry_jam", "sandwiches:blueberry_jam"},
                              },
-  ["raspberry_jam"] =        {{"veggie", "veggie", "veggie"}, "Rasperry jam", 7,
+  ["raspberry_jam"] =        {{"veggie", "veggie", "veggie"}, "Raspberry jam", 7,
                               {"sandwiches:raspberry_jam", "sandwiches:raspberry_jam", "sandwiches:raspberry_jam"},
                              },
   ["strawberry_jam"] =       {{"veggie", "veggie", "veggie"}, "Strawberry jam", 7,
